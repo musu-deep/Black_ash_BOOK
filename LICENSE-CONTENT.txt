@@ -1,0 +1,12 @@
+Content License Placeholder
+
+This repository contains written content, project framing materials, contribution templates,
+and editorial documentation intended for adaptation by the project owner.
+
+Before public launch, review and replace this file with the final content license that matches
+your publishing strategy, contribution policy, and legal position.
+
+Recommended options to consider:
+- All Rights Reserved
+- CC BY-NC-SA 4.0
+- Custom contributor agreement
